@@ -1,0 +1,27 @@
+# Q4. Write a program to demonstrate all compound assignment operators.
+a = 10
+a += 5
+print("a += 5  ->", a)
+a -= 3
+print("a -= 3  ->", a)
+a *= 2
+print("a *= 2  ->", a)
+a /= 4
+print("a /= 4  ->", a)
+a //= 4
+print("a //= 4 ->", a)
+a = 17
+a %= 5
+print("a %= 5  ->", a)
+a **= 3
+print("a **= 3 ->", a)
+a &= 12
+print("a &= 12 ->", a)
+a |= 3
+print("a |= 3  ->", a)
+a ^= 5
+print("a ^= 5  ->", a)
+a <<= 2
+print("a <<= 2 ->", a)
+a >>= 1
+print("a >>= 1 ->", a)
